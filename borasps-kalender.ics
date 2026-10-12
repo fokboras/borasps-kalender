@@ -2474,6 +2474,14 @@ UID:39a27f48e659e28dee1736d7fcbb5b21@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/9900/-/soendagskytte
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14380/-/krm-militaer-snabbmatch
+DTEND:20261031T160000Z
+DTSTART:20261031T080000Z
+SUMMARY:Krm Militär Snabbmatch
+UID:2ca60e387880f46ac3efe80b5cf1b5dc@borasps-kalender
+URL:https://borasps.se/index.php/kalender/handelsedetaljer/14380/-/krm-militaer-snabbmatch
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14241/-/ipsc-traening
 DTEND:20260902T180000Z
 DTSTART:20260902T160000Z
