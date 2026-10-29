@@ -882,12 +882,12 @@ UID:9a27dcc0795182e8cbc9901361896627@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/8180/-/torsdagsskytte
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/8742/-/antikrundan
-DTEND:20261202T120000Z
-DTSTART:20261202T090000Z
-SUMMARY:Antikrundan
-UID:0cc6a8c73cb1e9cadfc2854e54c2ca89@borasps-kalender
-URL:https://borasps.se/index.php/kalender/handelsedetaljer/8742/-/antikrundan
+DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14381/-/sponsorskytte
+DTEND:20261107T123000Z
+DTSTART:20261107T100000Z
+SUMMARY:Sponsorskytte
+UID:3a78430993cf19bde39d778f59012bc4@borasps-kalender
+URL:https://borasps.se/index.php/kalender/handelsedetaljer/14381/-/sponsorskytte
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/9918/-/soendagskytte
@@ -896,6 +896,14 @@ DTSTART:20260621T070000Z
 SUMMARY:Söndagskytte
 UID:942d26fd7da1f3e94c672d0d3d3801d2@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/9918/-/soendagskytte
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/8742/-/antikrundan
+DTEND:20261202T120000Z
+DTSTART:20261202T090000Z
+SUMMARY:Antikrundan
+UID:0cc6a8c73cb1e9cadfc2854e54c2ca89@borasps-kalender
+URL:https://borasps.se/index.php/kalender/handelsedetaljer/8742/-/antikrundan
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14211/-/50m-bokad
