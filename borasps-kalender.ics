@@ -794,6 +794,14 @@ UID:ca5442f01ce1e8d12fe492045ee4562e@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/14243/-/ipsc-traening
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14383/-/vinterfaelt-2
+DTEND:20260307T170000Z
+DTSTART:20260307T080000Z
+SUMMARY:Vinterfält 2
+UID:25842af47e442754a7ecfb7edff06bae@borasps-kalender
+URL:https://borasps.se/index.php/kalender/handelsedetaljer/14383/-/vinterfaelt-2
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14349/-/nyboerjarkurs-fok
 DTEND:20260909T180000Z
 DTSTART:20260909T160000Z
@@ -1658,20 +1666,20 @@ UID:d691c5b3bba69d31f764862959adeefe@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/14285/-/precision-krt
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14293/-/faelt-krt
-DTEND:20260503T140000Z
-DTSTART:20260503T070000Z
-SUMMARY:Fält Krt
-UID:d55a5ac968e4b472a14de43e9999b91d@borasps-kalender
-URL:https://borasps.se/index.php/kalender/handelsedetaljer/14293/-/faelt-krt
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14223/-/ipsc-traening
 DTEND:20260429T180000Z
 DTSTART:20260429T160000Z
 SUMMARY:IPSC Träning
 UID:a61bd2455e4e33989b74f501fd356205@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/14223/-/ipsc-traening
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14293/-/faelt-krt
+DTEND:20260503T140000Z
+DTSTART:20260503T070000Z
+SUMMARY:Fält Krt
+UID:d55a5ac968e4b472a14de43e9999b91d@borasps-kalender
+URL:https://borasps.se/index.php/kalender/handelsedetaljer/14293/-/faelt-krt
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14225/-/ipsc-traening
