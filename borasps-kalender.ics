@@ -290,6 +290,14 @@ UID:9dd9cffbe5d02fd69dc25bc6875d92a7@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/14234/-/ipsc-traening
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14390/-/50m-bokad
+DTEND:20261205T160000Z
+DTSTART:20261205T080000Z
+SUMMARY:50M Bokad
+UID:2ffc0ee5bc944f5bda0001614e3da0cc@borasps-kalender
+URL:https://borasps.se/index.php/kalender/handelsedetaljer/14390/-/50m-bokad
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/8732/-/antikrundan
 DTEND:20260923T110000Z
 DTSTART:20260923T080000Z
@@ -1432,6 +1440,14 @@ DTSTART:20260602T160000Z
 SUMMARY:Nybörjarkurs Bps
 UID:6508673121d66a5584a924e014cc53d6@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/14308/-/nyboerjarkurs-bps
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14391/-/50m-bokad
+DTEND:20261206T160000Z
+DTSTART:20261206T080000Z
+SUMMARY:50M Bokad
+UID:1b52817ceb747d8d2af5032693d4daf9@borasps-kalender
+URL:https://borasps.se/index.php/kalender/handelsedetaljer/14391/-/50m-bokad
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/8695/-/antikrundan
