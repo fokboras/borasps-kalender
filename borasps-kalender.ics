@@ -1466,6 +1466,14 @@ UID:c0374e95a681c935616890bfc8884b3d@borasps-kalender
 URL:https://borasps.se/index.php/kalender/handelsedetaljer/14360/-/sm-traening-magnum
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14393/-/nyarsskjutning
+DTEND:20261231T110000Z
+DTSTART:20261231T080000Z
+SUMMARY:Nyarsskjutning
+UID:9bb35ac74c7e65adf13abd631e7b1467@borasps-kalender
+URL:https://borasps.se/index.php/kalender/handelsedetaljer/14393/-/nyarsskjutning
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Källa: https://borasps.se/index.php/kalender/handelsedetaljer/14281/-/standardpistol
 DTEND:20260813T180000Z
 DTSTART:20260813T143000Z
